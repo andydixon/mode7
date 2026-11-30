@@ -20,6 +20,16 @@ MODE 7 is a browser-based interactive story engine that recreates the look and f
 3. Open `index.html` in a modern web browser
 4. Press ENTER to begin the story
 
+### Terminal version (Rust)
+
+A Linux terminal port lives in `rust/`. It plays its own copy of the story, `rust/src/story.json` (compiled into the binary), in a 40×25 grid using ANSI colours.
+
+```sh
+cd rust && cargo run --release
+```
+
+ENTER advances/fast-forwards, ESC or Ctrl+C quits.
+
 ## Architecture
 
 ### Core Components

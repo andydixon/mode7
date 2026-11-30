@@ -1,0 +1,9 @@
+[package]
+name = "mode7"
+version = "0.1.0"
+edition = "2021"
+description = "MODE 7 story engine for the Linux terminal"
+
+[dependencies]
+crossterm = "0.28"
+serde_json = "1"

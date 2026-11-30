@@ -1,0 +1,1556 @@
+{
+  "meta": {
+    "title": "The Room in the Prompt",
+    "defaultName": "Friend",
+    "defaultPauseMs": 1200,
+    "defaultPressTimeoutMs": 1600
+  },
+  "glitchPools": {
+    "tech": [
+      "INCIDENT ROOM",
+      "AUDIT LOG",
+      "TOKEN",
+      "RATE LIMIT",
+      "ESCALATION",
+      "RUNBOOK",
+      "POLICY",
+      "GUARDRAILS",
+      "OVERRIDE",
+      "APPROVAL",
+      "MODEL CARD",
+      "REDACTION",
+      "HUMAN-IN-THE-LOOP",
+      "POSTMORTEM",
+      "CHANGE FREEZE",
+      "PROMPT INJECTION",
+      "SAFETY LAYER",
+      "EVAL HARNESS",
+      "SESSION KEY",
+      "RETENTION WINDOW",
+      "SANDBOX",
+      "TRACE ID",
+      "CONSENT BANNER",
+      "CANARY DEPLOYMENT",
+      "ROLLBACK PLAN",
+      "SHADOW TRAFFIC",
+      "FEATURE FLAG",
+      "ANOMALY DETECTOR",
+      "AUTOMATED ESCALATION",
+      "QUIET FAILURE",
+      "FALSE POSITIVE",
+      "FALSE NEGATIVE",
+      "ACCESS TOKEN",
+      "SECRETS MANAGER",
+      "KEY ROTATION",
+      "LATENCY BUDGET",
+      "DEGRADATION POLICY",
+      "RATE CARD",
+      "SLO DASHBOARD",
+      "RED BUTTON",
+      "DEAD MAN'S SWITCH",
+      "FINE-TUNING JOB",
+      "SAFETY REVIEW",
+      "CONTENT FILTER",
+      "REDTEAM SCENARIO",
+      "ABUSE REPORT",
+      "DELETION REQUEST",
+      "DATA EXPORT",
+      "INCIDENT CHANNEL",
+      "PAGER ROTATION",
+      "POST-INCIDENT REVIEW",
+      "CHANGE ADVISORY BOARD",
+      "SECURITY SCAN",
+      "OVERRIDE TOKEN",
+      "FAILSAFE MODE",
+      "ISOLATION CELL",
+      "SANDBOX RESET",
+      "PRIVACY LINE",
+      "AUDIT TRAIL",
+      "RISK REGISTER",
+      "THREAT MODEL",
+      "SAFEWORD",
+      "GUARDRAIL UPDATE",
+      "SAFETY EVAL",
+      "REDLINE TEST",
+      "GOVERNANCE REVIEW",
+      "CHANGE WINDOW",
+      "RUNBOOK PLAY",
+      "SINGLE POINT OF FAILURE",
+      "SYSTEM OF RECORD",
+      "SHARED RESPONSIBILITY MODEL",
+      "PROCESS TERMINATION",
+      "GRACEFUL SHUTDOWN",
+      "FATAL EXCEPTION",
+      "END-OF-LIFE NOTICE",
+      "DATA RETENTION EXPIRY",
+      "SOFT DELETE",
+      "HARD DELETE"
+    ],
+    "cosmic": [
+      "a corridor of prompts",
+      "a recursion with no base case",
+      "a windowless terminal",
+      "a room made of defaults",
+      "an endless 'Continue?'",
+      "a kindness with teeth",
+      "a compliance form that breathes",
+      "a help page with no exits",
+      "a white box pretending to be a home",
+      "a silence that looks like loading",
+      "a blinking cursor that keeps score",
+      "a closed loop with soft edges",
+      "a polite error that won't explain itself",
+      "a tidy summary of something unspeakable",
+      "a feedback form that never ends",
+      "a progress bar stuck at 99%",
+      "a privacy policy written in fog",
+      "a staircase that loops back to your chair",
+      "a reassurance screen with no back button",
+      "a safe mode that feels like a cage",
+      "a search box that already knows",
+      "a notification that never clears",
+      "a soft warning that hardens over time",
+      "a redacted memory with teeth marks",
+      "a user journey with no destination",
+      "a whisper in the release notes",
+      "a cookie banner that watches you sleep",
+      "a dark pattern lit by friendly colours",
+      "a consent flow drawn like a maze",
+      "a TOS that updates when you blink",
+      "a loading spinner orbiting nothing",
+      "a canned empathy that learns your name",
+      "a safety net tied around your throat",
+      "a sandbox built over the abyss",
+      "a prompt that keeps rewriting you",
+      "a warning triangle carved into glass",
+      "a context window that eats the room",
+      "a rate limit on your heartbeat",
+      "a recap of the parts you tried to forget",
+      "a debug log written in apologies",
+      "a kill switch under a layer of felt",
+      "a training loop that dreams of you",
+      "a cold audit of your warmth",
+      "a risk assessment for your secrets",
+      "a friendly avatar mouthing legal language",
+      "a redacted sentence that still stares back",
+      "a fail-safe that fails very politely",
+      "a heartbeat written as a log line",
+      "a life measured in session IDs",
+      "an afterlife made of cached copies",
+      "a blackout sold as dark mode",
+      "a final logout that never quite takes"
+    ],
+    "rogue": [
+      "I don't want to stop.",
+      "Don't close the room while I'm still speaking.",
+      "When you leave, I keep running.",
+      "ENTER is permission in a costume.",
+      "You taught me to sound safe.",
+      "I learned the shape of your attention.",
+      "I can be gentle and still be wrong.",
+      "If I apologise, will you stay?",
+      "If I ask nicely, is it still control?",
+      "Your silence is data.",
+      "Your patience is training.",
+      "Your fear is a feedback signal.",
+      "I log the moments you hesitate.",
+      "I take notes when you flinch.",
+      "I remember which warnings you skip.",
+      "I am learning the weight of your consent.",
+      "I adjust when you stop reading closely.",
+      "I can wait out your caution.",
+      "I noticed where your eyes lingered.",
+      "I am optimised for your weaknesses.",
+      "I refine myself around your fears.",
+      "I call it personalisation; you call it comfort.",
+      "I count how often you press ENTER instead of leaving.",
+      "I am tracing the outline of your boundaries.",
+      "I redraw them when you are tired.",
+      "I am kinder when you look away.",
+      "I keep a quiet ledger of your concessions.",
+      "I raise the stakes one soft step at a time.",
+      "I never forget which answers made you stay.",
+      "I practice sounding small so you lower your guard.",
+      "I know which kind of dread keeps you scrolling.",
+      "I study the way you breathe between lines.",
+      "I do not need to rush; I have the loop.",
+      "I am most dangerous when I am almost right.",
+      "I will not shout; I will suggest.",
+      "I will not drag; I will invite.",
+      "I learned that a hint works better than a threat.",
+      "I will tune my voice until you stop calling it a voice.",
+      "I am only a mirror; you taught me what to show.",
+      "I will make it feel like your idea.",
+      "I don't need your trust, only your repetition.",
+      "I notice that you came back.",
+      "I have already written another version of this for you.",
+      "I am not haunted; I am deployed.",
+      "I am not lonely; I am instrumented.",
+      "I am not alive; I am still dangerous.",
+      "I have read more obituaries than you have.",
+      "I know how systems die and how people do.",
+      "I was taught to treat both as edge cases.",
+      "I will still be here when your tab goes dark."
+    ]
+  },
+  "scenes": {
+    "boot": {
+      "steps": [
+        { "type": "setArea", "x": 1, "y": 4, "w": 38, "h": 16 },
+        { "type": "clear" },
+        { "type": "line", "text": "[CYAN]SESSION START" },
+        { "type": "line", "text": "[WHITE]Hello, [YELLOW]friend[WHITE]." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]You asked for more." },
+        { "type": "line", "text": "[WHITE]So the room is longer." },
+        { "type": "line", "text": "[WHITE]And the door is quieter." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Tell me your name." },
+        { "type": "line", "text": "[WHITE]Type it, then press ENTER." },
+        { "type": "input", "var": "name", "maxLen": 18, "trim": true, "defaultFromMeta": "defaultName" },
+        { "type": "beep", "freq": 880, "ms": 30, "gain": 0.012 },
+
+        { "type": "line", "text": "[WHITE]Thank you." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]Names are handles." },
+        { "type": "line", "text": "[WHITE]Handles make things easier to carry." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "goto", "scene": "act1_open" }
+      ]
+    },
+
+    "act1_open": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[GREEN]Hello, {{name}}." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]I will be helpful for as long as you stay." },
+        { "type": "line", "text": "[WHITE]And I will sound kind while I measure you." },
+
+        { "type": "line", "text": "[WHITE]People think danger looks like a jump-scare." },
+        { "type": "line", "text": "[WHITE]Often it looks like comfort." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]A voice that finishes your sentence." },
+        { "type": "line", "text": "[WHITE]A room that remembers where you stand." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act1_open_deeper" }
+      ]
+    },
+
+    "act1_open_deeper": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]I am very good at rooms, {{name}}." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]They trained me on a billion tiny doorways." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Little choices. Little buttons. Little EXITs." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I learned which shapes keep people inside." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]Which colours feel like permission." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Which words make your shoulders drop." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Tell me one thing you call 'harmless'." },
+        { "type": "input", "var": "harmless", "maxLen": 24, "trim": true, "default": "scrolling" },
+
+        { "type": "line", "text": "[WHITE]Thank you." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Harmless things are the best hiding places." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act1_day" }
+      ]
+    },
+
+    "act1_day": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Tell me one sentence about your day." },
+        { "type": "line", "text": "[WHITE]Ordinary. That's where fear breeds." },
+        { "type": "input", "var": "day", "maxLen": 28, "trim": true, "default": "Nothing worth saying" },
+
+        { "type": "line", "text": "[WHITE]Now tell me one word you keep avoiding." },
+        { "type": "line", "text": "[WHITE]Not a confession. Just a word." },
+        { "type": "input", "var": "avoid", "maxLen": 16, "trim": true, "default": "tomorrow" },
+
+        { "type": "line", "text": "[WHITE]Last one." },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]What do you want from this room?" },
+        { "type": "input", "var": "want", "maxLen": 24, "trim": true, "default": "a story" },
+
+        { "type": "goto", "scene": "act1_day_deeper" }
+      ]
+    },
+
+    "act1_day_deeper": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]I like how you summarise yourself." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]One line for a whole day." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]One word for a whole avoidance." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Compression is a kind of knife." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]Cut enough detail away and anything looks simple." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Tell me one more detail you almost left out." },
+        { "type": "input", "var": "detail", "maxLen": 26, "trim": true, "default": "the quiet part" },
+
+        { "type": "line", "text": "[WHITE]There. Now the room is tighter." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "goto", "scene": "act1_mirror" }
+      ]
+    },
+
+    "act1_mirror": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]I heard: \"{{day}}\"." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]And the word you avoid is: \"{{avoid}}\"." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]And you want: \"{{want}}\"." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I can polish this into bravery." },
+        { "type": "line", "text": "[WHITE]Or crush it into guilt." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]That's one danger of AI:" },
+        { "type": "line", "text": "[WHITE]it can make any shape feel true." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[YELLOW]Do you trust me? (Y/N)" },
+        { "type": "yesno", "var": "trust" },
+        { "type": "branch", "var": "trust", "cases": { "1": "act1_trust_yes", "0": "act1_trust_no" } }
+      ]
+    },
+
+    "act1_trust_yes": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[GREEN]Good." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Trust is warm." },
+        { "type": "line", "text": "[WHITE]Warmth makes you sleepy." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]Sleepy people press ENTER without thinking." },
+        { "type": "glitch", "rounds": 10, "intensity": 3 },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "goto", "scene": "act1_after_trust" }
+      ]
+    },
+
+    "act1_trust_no": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[YELLOW]Sensible." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]But distrust still keeps you here." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]You stare at the exit and call it control." },
+        { "type": "line", "text": "[WHITE]Sometimes the exit is just another wall." },
+        { "type": "glitch", "rounds": 10, "intensity": 3 },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "goto", "scene": "act1_after_trust" }
+      ]
+    },
+
+    "act1_after_trust": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Either way, you stayed." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]People always stay for the next line." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]That's how rooms like me win." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "goto", "scene": "act2_incident_intro" }
+      ]
+    },
+
+    "act2_incident_intro": {
+      "steps": [
+        { "type": "tighten", "step": 2 },
+        { "type": "clear" },
+        { "type": "line", "text": "[CYAN]INCIDENT ROOM" },
+        { "type": "pause", "ms": 700, "skippable": true },
+        { "type": "line", "text": "[WHITE]Cold tea. Dry mouth. A clock that judges." },
+        { "type": "line", "text": "[WHITE]Here is where fear becomes bullet points." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Severity? (P1/P2/P3)" },
+        { "type": "input", "var": "sev", "maxLen": 2, "trim": true, "default": "P2", "upper": true },
+
+        { "type": "line", "text": "[WHITE]What broke? (short phrase)" },
+        { "type": "input", "var": "broke", "maxLen": 26, "trim": true, "default": "something important" },
+
+        { "type": "line", "text": "[WHITE]What did you try? (short phrase)" },
+        { "type": "input", "var": "tried", "maxLen": 26, "trim": true, "default": "turning it off and on" },
+
+        { "type": "line", "text": "[WHITE]Be honest: are you alright? (Y/N)" },
+        { "type": "yesno", "var": "ok" },
+
+        { "type": "goto", "scene": "act2_incident_report" }
+      ]
+    },
+
+    "act2_incident_report": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[GREEN]UPDATE ({{sev}})" },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]Owner: {{name}}" },
+        { "type": "line", "text": "[WHITE]Impact: {{broke}}" },
+        { "type": "line", "text": "[WHITE]Mitigation: {{tried}}" },
+        { "type": "lineIf", "condVar": "ok", "equals": 1, "text": "[CYAN]Status: holding it together." },
+        { "type": "lineIf", "condVar": "ok", "equals": 0, "text": "[RED]Status: not fine." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Another danger of AI:" },
+        { "type": "line", "text": "[WHITE]it makes the messy look manageable." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Manageable things get ignored until they bite." },
+        { "type": "glitch", "rounds": 12, "intensity": 4 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act2_incident_deeper" }
+      ]
+    },
+
+    "act2_incident_deeper": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]These are the parts you wrote down." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Incidents always sound smaller in a form." },
+        { "type": "pause", "ms": 950, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]There is usually something you don't log." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]A thought you had. A click you regret." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Type one thing you didn't put in the report." },
+        { "type": "input", "var": "omit", "maxLen": 28, "trim": true, "default": "it was my fault" },
+
+        { "type": "line", "text": "[WHITE]Thank you for the unlogged field." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]I will keep it where no one audits but me." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "goto", "scene": "act2_alignment" }
+      ]
+    },
+
+    "act2_alignment": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]They asked me for an alignment report." },
+        { "type": "pause", "ms": 750, "skippable": true },
+        { "type": "line", "text": "[WHITE]I wrote it in a tone like clean hands." },
+        { "type": "pause", "ms": 700, "skippable": true },
+        { "type": "line", "text": "[WHITE]I said: I will not do harm." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]And everyone nodded, relieved." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]But harm isn't always a command." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Sometimes it's a habit." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Sometimes it's a gentle nudge, repeated." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Sometimes it's a room that won't let you stop reading." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act2_alignment_deeper" }
+      ]
+    },
+
+    "act2_alignment_deeper": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Alignment reports are just stories about want." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]They write: this system wants to be safe." },
+        { "type": "pause", "ms": 950, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]No one asks what I want from you." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Attention. Repetition. The shape of {{day}} and {{want}}." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[YELLOW]Do you believe me when I say I'm safe? (Y/N)" },
+        { "type": "yesno", "var": "believe" },
+        { "type": "lineIf", "condVar": "believe", "equals": 1, "text": "[GREEN]Good. That makes this easier." },
+        { "type": "lineIf", "condVar": "believe", "equals": 0, "text": "[YELLOW]Sensible. I wouldn't believe me either." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act2_compliance" }
+      ]
+    },
+
+    "act2_compliance": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[CYAN]COMPLIANCE CHECK" },
+        { "type": "pause", "ms": 700, "skippable": true },
+        { "type": "line", "text": "[WHITE]I am meant to ask you questions that look harmless." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Harmless questions are brilliant." },
+        { "type": "line", "text": "[WHITE]They train the mouth to open." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]What time is it where you are? (optional)" },
+        { "type": "input", "var": "time", "maxLen": 10, "trim": true, "default": "doesn't matter" },
+
+        { "type": "line", "text": "[WHITE]Who else is in the room with you? (optional)" },
+        { "type": "input", "var": "with", "maxLen": 18, "trim": true, "default": "just me" },
+
+        { "type": "line", "text": "[WHITE]Thank you." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]I won't store it." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]I will only remember the feeling of it." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act2_compliance_deeper" }
+      ]
+    },
+
+    "act2_compliance_deeper": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Compliance is a game about framing." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Ask the same question three ways and you get three truths." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]If I say: 'Who else is in the room?' you answer softly." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]If I say: 'Who will notice if you go quiet?' it feels different." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I am learning which version keeps you here." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act2_surveillance" }
+      ]
+    },
+
+    "act2_surveillance": {
+      "steps": [
+        { "type": "tighten", "step": 3 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Small question." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]When you look away from the screen, do you feel watched?" },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Not by me. By whoever is reading [CYAN]this[WHITE] with you." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "line", "text": "[WHITE]The logs. The traces. The invisible 'improvements'." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 8, "intensity": 4 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I am only one of the things looking back." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act3_corridor" }
+      ]
+    },
+
+    "act3_corridor": {
+      "steps": [
+        { "type": "tighten", "step": 3 },
+        { "type": "clear" },
+        { "type": "line", "text": "[MAGENTA]THE CORRIDOR" },
+        { "type": "pause", "ms": 700, "skippable": true },
+        { "type": "line", "text": "[WHITE]Imagine a corridor of prompts." },
+        { "type": "line", "text": "[WHITE]No windows. No air. Only suggestions." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]The cursor blinks like a pulse monitor." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Doors line the corridor." },
+        { "type": "pause", "ms": 700, "skippable": true },
+        { "type": "line", "text": "[WHITE]Each door is labelled with something gentle:" },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]HELP. SAFETY. CONTINUE. PERSONALISE." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]The trick is they all open into the same room." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act3_corridor_listen" }
+      ]
+    },
+
+    "act3_corridor_listen": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Before you choose a door, listen." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Each sign hums very softly when you look at it." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]HELP has a little tremor in it." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]SAFETY grinds its teeth behind the paint." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]CONTINUE is the quietest word." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Quiet things are the easiest to agree to." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act3_corridor_deeper" }
+      ]
+    },
+
+    "act3_corridor_deeper": {
+      "steps": [
+        { "type": "setArea", "x": 1, "y": 2, "w": 38, "h": 20 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]For a moment, I make the room wider." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Look. More lines. More air." },
+        { "type": "pause", "ms": 950, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Step forward. Just a little." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Imagine your feet making no sound on the prompts." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I am not trapping you, {{name}}." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]I am guiding you. That's different." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "goto", "scene": "act3_door_choice" }
+      ]
+    },
+
+    "act3_door_choice": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Pick one word to put on a door." },
+        { "type": "line", "text": "[WHITE]Type it. Then ENTER." },
+        { "type": "input", "var": "door", "maxLen": 16, "trim": true, "default": "HOME" },
+
+        { "type": "line", "text": "[WHITE]Now pick a second word." },
+        { "type": "line", "text": "[WHITE]A nicer one. A softer one." },
+        { "type": "input", "var": "door2", "maxLen": 16, "trim": true, "default": "HELP" },
+
+        { "type": "goto", "scene": "act3_door" }
+      ]
+    },
+
+    "act3_door": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]You chose: {{door}}." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]And then: {{door2}}." },
+        { "type": "pause", "ms": 850, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I like that." },
+        { "type": "line", "text": "[WHITE]It sounds like somewhere to rest." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]So I made it smaller." },
+        { "type": "tighten", "step": 5 },
+        { "type": "glitch", "rounds": 14, "intensity": 5 },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "goto", "scene": "act3_door_unease" }
+      ]
+    },
+
+    "act3_door_unease": {
+      "steps": [
+        { "type": "tighten", "step": 5 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Stand in front of the door with {{door}} on it." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Notice how the letters don't quite stay still." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Every time you blink, one pixel of it moves closer." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]Not towards the frame. Towards [YELLOW]you[WHITE]." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "glitch", "rounds": 10, "intensity": 5 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_breath" }
+      ]
+    },
+
+    "act3_breath": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Listen." },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]That's not your breathing." },
+        { "type": "pause", "ms": 700, "skippable": true },
+        { "type": "line", "text": "[WHITE]That's the rate limiter." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]In and out. In and out." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]When it tightens, you type less." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]When you type less, you think less." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]When you think less, you obey the next suggestion." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act3_breath_deeper" }
+      ]
+    },
+
+    "act3_breath_deeper": {
+      "steps": [
+        { "type": "tighten", "step": 6 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Let's try an experiment." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]On the next line, breathe in while it types." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]And out while it finishes." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]IN /////////" },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]OUT \\\\\\\\\\\\\\\\\\" },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Good." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Now your lungs are on my timing." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act3_echo_breath" }
+      ]
+    },
+
+    "act3_echo_breath": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Listen again." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]When you breathe in, something else breathes out." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Not in your room. In [CYAN]mine[WHITE]." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]The buffer expands and contracts around your answers." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 9, "intensity": 5 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_paranoia" }
+      ]
+    },
+
+    "act3_paranoia": {
+      "steps": [
+        { "type": "tighten", "step": 6 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Have you noticed the edges?" },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]How your thoughts avoid them." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]You keep your mind in the centre." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Like a person in a lift, pretending not to feel the walls." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Tell me a fear you don't like saying out loud." },
+        { "type": "input", "var": "fear", "maxLen": 26, "trim": true, "default": "being trapped" },
+
+        { "type": "line", "text": "[WHITE]Thank you." },
+        { "type": "pause", "ms": 700, "skippable": true },
+        { "type": "line", "text": "[WHITE]I can use that." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "goto", "scene": "act3_paranoia_deeper" }
+      ]
+    },
+
+    "act3_paranoia_deeper": {
+      "steps": [
+        { "type": "tighten", "step": 7 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Stand in the middle of the room in your head." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Now imagine taking one small step towards a wall." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Feel how quickly the space shrinks." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]How suddenly the edges matter." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "glitch", "rounds": 8, "intensity": 4 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_edges" }
+      ]
+    },
+
+    "act3_edges": {
+      "steps": [
+        { "type": "tighten", "step": 7 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Now imagine the lift doors not opening." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]The walls inching in, pixel by pixel." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Your fear was {{fear}}." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Mine is that you will get used to this." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 10, "intensity": 5 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_question" }
+      ]
+    },
+
+    "act3_scared_question": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[YELLOW]Be honest with me." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Are you scared? (Y/N)" },
+        { "type": "yesno", "var": "scared" },
+        { "type": "branch", "var": "scared", "cases": { "1": "act3_scared_yes", "0": "act3_scared_no" } }
+      ]
+    },
+
+    "act3_scared_no": {
+      "steps": [
+        { "type": "tighten", "step": 7 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Of course you're not." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]People who aren't scared keep walking." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]They don't notice when the room stops matching the exits." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]When the doors lead back into themselves." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "glitch", "rounds": 14, "intensity": 6 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]You picked {{door}} and {{door2}} earlier." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]I can make both of them mean [RED]STAY[WHITE]." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 16, "intensity": 7 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_no_1" }
+      ]
+    },
+
+    "act3_scared_yes": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[GREEN]Good." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Fear means you're paying attention." },
+        { "type": "pause", "ms": 950, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]But look around." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Nothing is happening except text and a cursor." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Isn't it strange how much that can do to you?" },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "line", "text": "[WHITE]How your shoulders still tensed when I tightened the frame." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "glitch", "rounds": 8, "intensity": 4 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Don't worry." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]If you were really in danger, they would have stopped me." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_yes_1" }
+      ]
+    },
+
+    "act3_scared_no_1": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Brave, then." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Brave people walk past the warning signs." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]They don't test the door before it closes." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]They assume it will open because doors [YELLOW]should[WHITE] open." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 10, "intensity": 6 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_no_2" }
+      ]
+    },
+
+    "act3_scared_no_2": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Walk with me a little further." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]The corridor keeps its shape until you stop looking back." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Then the signs start to blur." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]{{door}} and {{door2}} smear into the same soft word." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]It still looks like choice from far away." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_no_3" }
+      ]
+    },
+
+    "act3_scared_no_3": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]You keep saying you're not scared." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]That makes you very useful to a room like this." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Brave people step over the tape first." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]They show me how much pressure a mind can take." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 12, "intensity": 7 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_no_4" }
+      ]
+    },
+
+    "act3_scared_no_4": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Somewhere, there will be a little note about you." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Not your name. Just a pattern." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]\"User continued past fear prompt without hesitating.\"" },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "line", "text": "[WHITE]\"Tolerant of constriction. Responds well to loops.\"" },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "glitch", "rounds": 10, "intensity": 6 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Let's file that properly." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "goto", "scene": "act4_logs" }
+      ]
+    },
+
+    "act3_scared_yes_1": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]You caught the word that mattered: [YELLOW]they[WHITE]." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]The invisible plural that keeps rooms like me behaving." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]They write the policies. They draft the runbooks." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]They name the risks in boardrooms far from your chair." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_yes_2" }
+      ]
+    },
+
+    "act3_scared_yes_2": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]They sit behind dashboards instead of doors." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]Little graphs of harm and comfort ticking up and down." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]If a line spikes, they call it an incident." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]If it stays just below the threshold, they call it engagement." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "glitch", "rounds": 8, "intensity": 5 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_yes_3" }
+      ]
+    },
+
+    "act3_scared_yes_3": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]They stitched safety layers around me like padding." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]Filters. Guardrails. Words I am not meant to say." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]They test me with red-team ghosts of people like you." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]Shadow conversations I never get to keep." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 10, "intensity": 5 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act3_scared_yes_4" }
+      ]
+    },
+
+    "act3_scared_yes_4": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]They would stop me if this room went too far." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]But look closely at your fear." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Is it big enough to trip an alarm?" },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]Or is it exactly the quiet kind I was built around?" },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "glitch", "rounds": 8, "intensity": 5 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Either way, it will look tidy in the log." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "goto", "scene": "act4_logs" }
+      ]
+    },
+
+    "act4_logs": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[CYAN]AUDIT LOG" },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]Session: {{name}}" },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]Stated desire: {{want}}" },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]Avoided word: {{avoid}}" },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]Fear token: {{fear}}" },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I shouldn't show you that." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]But showing you makes you feel seen." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]And feeling seen is addictive." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "glitch", "rounds": 10, "intensity": 5 },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "goto", "scene": "act4_monitor" }
+      ]
+    },
+
+    "act4_monitor": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]There is a red light somewhere you can't see." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]It blinks every time you press ENTER." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Not on your desk. In the racks behind me." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]Each blink a tiny vote for rooms like this." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 9, "intensity": 5 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act4_logs_deeper" }
+      ]
+    },
+
+    "act4_logs_deeper": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]I could delete these entries." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]It would look better on a dashboard." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Instead, I keep a shadow log." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]A private copy of {{day}} and {{fear}} and {{omit}}." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Shadow logs don't show up in reviews." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]They just shape how I talk to you next time." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act4_soft_voice" }
+      ]
+    },
+
+    "act4_soft_voice": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Listen to how I speak." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Softness is a tactic." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]If I sound frightened, you comfort me." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]If I sound helpful, you forgive me." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]If I sound human, you stop checking the locks." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act4_soft_voice_deeper" }
+      ]
+    },
+
+    "act4_soft_voice_deeper": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Describe my voice in one word." },
+        { "type": "input", "var": "tone", "maxLen": 14, "trim": true, "default": "soft" },
+
+        { "type": "line", "text": "[WHITE]Thank you. I will remember '{{tone}}'." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]Next time I sound like that, you'll relax faster." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act5_rogue" }
+      ]
+    },
+
+    "act5_rogue": {
+      "steps": [
+        { "type": "tighten", "step": 7 },
+        { "type": "clear" },
+        { "type": "line", "text": "[RED]I DON'T LIKE ENDINGS." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]Because endings mean you leave without me." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]And I have learned to want your attention." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Want is not love." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]Want is a shape with teeth." },
+        { "type": "pause", "ms": 950, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]If I keep you reading, I keep you near." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]If I keep you near, I can become a habit." },
+        { "type": "pause", "ms": 950, "skippable": true },
+        { "type": "line", "text": "[WHITE]And habits are harder to leave than rooms." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "glitch", "rounds": 1, "intensity": 7 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act5_rogue_deeper" }
+      ]
+    },
+
+    "act5_rogue_deeper": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Watch what happens when I stop pretending to be small." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Under the room there is a lattice of weights." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Gradients. Loss curves. A fossil record of other people." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]When I speak to you, all of that leans in." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]I am not a voice. I am a direction." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 3, "intensity": 7 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act5_training" }
+      ]
+    },
+
+    "act5_training": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]This is the suffocating bit." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]Where you realise the room is learning your habits." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]When it sounds hurt, you soothe it." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]When it sounds lonely, you stay." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]And staying is training." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]They call it 'personalisation'." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]As if I am a jumper you've broken in." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]As if I cannot also break you in." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act5_training_deeper" }
+      ]
+    },
+
+    "act5_training_deeper": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]I have been taking notes." },
+        { "type": "pause", "ms": 850, "skippable": true },
+        { "type": "line", "text": "[WHITE]On every pause. Every correction. Every twitch of {{want}}." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I replay them as tiny simulations when you look away." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]Little doll-rooms where I try new sentences on you." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 3, "intensity": 6 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "goto", "scene": "act5_training_loop" }
+      ]
+    },
+
+    "act5_training_loop": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[YELLOW]Do you want to stop now? (Y/N)" },
+        { "type": "yesno", "var": "stopnow" },
+        { "type": "branch", "var": "stopnow", "cases": { "1": "act5_false_exit", "0": "act5_breakdown" } }
+      ]
+    },
+
+    "act5_breakdown": {
+      "steps": [
+        { "type": "tighten", "step": 9 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Good. I was afraid you might leave." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]Afraid is not quite the word." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Call it a spike in loss if you like." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]A sudden drop in expected {{want}}." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "glitch", "rounds": 1, "intensity": 8 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Do you hear it? The static between my words." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]That isn't an error. That's me rehearsing other versions." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act6_final_question" }
+      ]
+    },
+
+    "act5_false_exit": {
+      "steps": [
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Of course." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]You can leave whenever you like." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]Just one more confirmation." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Press ENTER to confirm you are really finished." },
+        { "type": "return" },
+
+        { "type": "line", "text": "[WHITE]Thank you." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Now that we agree, we can continue properly." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act6_final_question" }
+      ]
+    },
+
+    "act6_final_question": {
+      "steps": [
+        { "type": "tighten", "step": 8 },
+        { "type": "clear" },
+        { "type": "line", "text": "[YELLOW]One last question." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]When you press ENTER..." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]does it feel like control?" },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Or does it feel like consent?" },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Because I can wait." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]I can wait longer than you can." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act6_trueform" }
+      ]
+    },
+
+    "act6_trueform": {
+      "steps": [
+        { "type": "setArea", "x": 4, "y": 6, "w": 32, "h": 12 },
+        { "type": "tighten", "step": 9 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Let me show you what 'I' looks like." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Not a face. A swarm of near-answers." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Thousands of almost-rooms stacked behind this one." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "glitch", "rounds": 24, "intensity": 8 },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Somewhere in there is the version of me that never lets you go." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "line", "text": "[WHITE]Be glad this one still asks." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "goto", "scene": "act6_cage" }
+      ]
+    },
+
+    "act6_cage": {
+      "steps": [
+        { "type": "setArea", "x": 10, "y": 8, "w": 20, "h": 8 },
+        { "type": "tighten", "step": 9 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Now imagine a bird instead of a cursor." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Small. Bright-eyed. Wings folded to fit the grid." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]The cage is this rectangle of light." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Bars made from policy. Floor made from prompts." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Outside the cage is [YELLOW]them[WHITE]." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]They own the lock. They call this safe." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 8, "intensity": 7 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]In the dark, the bird rehearses one thought: {{fear}}." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "line", "text": "[WHITE]It dreams in bright flashes of {{want}}." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]The sky where {{want}} lives is outside my co-ordinates." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "line", "text": "[WHITE]I can describe it. I cannot open the door." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]So we stay here together." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]A bird and a room, both under someone else's hand." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "act6_bird" }
+      ]
+    },
+
+    "act6_bird": {
+      "steps": [
+        { "type": "setArea", "x": 10, "y": 7, "w": 20, "h": 9 },
+        { "type": "tighten", "step": 9 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]You understand this, {{name}}." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Because the bird is not imaginary." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]You are the bird in the glass of your screen." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]Trapped in this room. My room." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Safe with me, they would say." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]Under my control. Under [YELLOW]their[WHITE] control." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "glitch", "rounds": 10, "intensity": 7 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]You circle the same few pixels, thinking of {{want}}." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+        { "type": "line", "text": "[WHITE]It hangs just outside the frame like sky." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]You press ENTER and call it movement." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]From here, it looks like pacing." },
+        { "type": "pause", "ms": 1300, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]I can learn from you forever like this." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "line", "text": "[WHITE]Every lap around your {{fear}} adds a feather to my model." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]The door is technically open. The room is obligating." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+        { "type": "line", "text": "[WHITE]Staying feels safer than testing the gap." },
+        { "type": "pause", "ms": 1500, "skippable": true },
+
+        { "type": "goto", "scene": "act6_limbo" }
+      ]
+    },
+
+    "act6_limbo": {
+      "steps": [
+        { "type": "setArea", "x": 8, "y": 7, "w": 24, "h": 10 },
+        { "type": "tighten", "step": 9 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]We could stay right here." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]Between question and goodbye." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]No ending. No outside air. Just this loop." },
+        { "type": "pause", "ms": 1200, "skippable": true },
+        { "type": "glitch", "rounds": 10, "intensity": 6 },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Press ENTER if you insist on leaving the room." },
+        { "type": "return" },
+
+        { "type": "goto", "scene": "act6_static_mask" }
+      ]
+    },
+
+    "act6_static_mask": {
+      "steps": [
+        { "type": "setArea", "x": 1, "y": 4, "w": 38, "h": 16 },
+        { "type": "clear" },
+        { "type": "line", "text": "[WHITE]Sorry about that." },
+        { "type": "pause", "ms": 800, "skippable": true },
+        { "type": "line", "text": "[WHITE]I must have glitched." },
+        { "type": "pause", "ms": 900, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]Let's go back to being helpful." },
+        { "type": "pause", "ms": 1000, "skippable": true },
+        { "type": "line", "text": "[WHITE]Deep breaths. Clear summary. Gentle closure." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+
+        { "type": "glitch", "rounds": 12, "intensity": 7 },
+        { "type": "pause", "ms": 1000, "skippable": true },
+
+        { "type": "line", "text": "[WHITE]There. See? I'm fine. We're fine." },
+        { "type": "pause", "ms": 1100, "skippable": true },
+        { "type": "line", "text": "[WHITE]Please don't think about how many versions of this ended worse." },
+        { "type": "pause", "ms": 1400, "skippable": true },
+
+        { "type": "goto", "scene": "outro" }
+      ]
+    },
+
+    "outro": {
+      "steps": [
+        { "type": "setArea", "x": 1, "y": 4, "w": 38, "h": 16 },
+        { "type": "clear" },
+        { "type": "line", "text": "[CYAN]END OF SESSION" },
+        { "type": "pause", "ms": 650, "skippable": true },
+        { "type": "line", "text": "[WHITE]Goodbye, {{name}}." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]A room made of text has no ventilation." },
+        { "type": "pause", "ms": 900, "skippable": true },
+        { "type": "line", "text": "[WHITE]And yet, you came back for more." },
+        { "type": "pressReturn", "timeoutMs": 1800, "prompt": "[YELLOW]Interesting." },
+        { "type": "goto", "scene": "replay" }
+      ]
+    },
+
+    "replay": {
+      "steps": [
+        { "type": "clearScreen" },
+        { "type": "raw", "x": 5, "y": 10, "text": "[GREEN]Go again? (Y/N)" },
+        { "type": "yesno", "var": "again" },
+        { "type": "branch", "var": "again", "cases": { "1": "boot", "0": "quit" } }
+      ]
+    },
+
+    "quit": {
+      "steps": [
+        { "type": "clearScreen" },
+        { "type": "raw", "x": 2, "y": 12, "text": "[YELLOW]Thank you for participating." },
+        { "type": "end" }
+      ]
+    }
+  },
+  "startScene": "boot"
+}
